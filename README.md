@@ -1,76 +1,35 @@
-# 👋 Hi, I'm Tracie Le
+# Hi, I'm Tracie Le 👋
 
-💼 MS in Business Analytics & Project Management @ University of Connecticut  
-📊 Former PwC Vietnam Tax Advisor  
-📍 Interested in Data Analytics • Machine Learning • Financial Analytics
+**MS in Business Analytics & Project Management, University of Connecticut** (graduating December 2026)  
+Accounting and tax background, now building in analytics, finance and AI automation. Based in Stamford, CT.
 
----
+I'm looking for quantitative, data and business analyst roles in finance.
 
-## 🔬 About Me
+## Experience
 
-I'm a Master's student in Business Analytics and Project Management at UConn with a background in accounting, tax advisory, and M&A due diligence at PwC Vietnam.
+- **Interactive Brokers**, Technical Specialist Intern (Summer 2026): built AI agents and automation for HR
+- **UConn School of Law**, Research Assistant (2026 to present): empirical research in Python and R
+- **PwC Vietnam**, Senior Associate, Corporate Tax and M&A (2022 to 2024)
 
-My interests focus on bridging finance and analytics through machine learning, predictive modeling, business intelligence, and data-driven decision making. I enjoy building projects that combine technical analytics with real business problems across finance, healthcare, and forecasting.
+CFA Program candidate.
 
-Currently, I’m exploring:
-- Predictive analytics & machine learning
-- Time-series forecasting
-- Business intelligence & visualization
-- Financial & risk analytics
+## Featured projects
 
----
+| Project | What it does | Tools |
+|---|---|---|
+| [Event Meal Planner](https://github.com/qtracie/event-meal-planner) (team) | Sizes catering orders from how much food was eaten at past events | HTML prototype, Python backtest |
+| [Connecticut Property Perspectives](https://github.com/qtracie/connecticut-housing-dashboard) (team) | Housing dashboard with five stakeholder views; I did the realtor view. [Live demo](https://qtracie.github.io/connecticut-housing-dashboard/) | JavaScript, Chart.js, D3 |
+| [Olist Delivery Performance](https://github.com/qtracie/olist-delivery-performance) (team) | Late orders averaged 2.57 review stars vs 4.30 for on-time orders | SQL, ER modeling |
+| [NASDAQ Weekly Forecasting](https://github.com/qtracie/nasdaq-weekly-stock-price-forecasting) | Model-based and human-adjusted forecasts of weekly closing prices | Python, ARIMA, XGBoost |
+| [Australian Election Tweets](https://github.com/qtracie/australian-election-twitter-analysis) | Sentiment, emotion and topic analysis of 180,000+ tweets | Python, NLP, transformers |
+| [Diabetes Risk Prediction](https://github.com/qtracie/diabetes-prediction) | Classifies diabetes risk from CDC health indicators | Python, scikit-learn, SMOTE |
 
-## 🛠 Technical Areas I Work In
+## Skills
 
-### Data Analytics & Machine Learning
-- Predictive modeling & classification
-- Regression analysis & statistical testing
-- Time-series forecasting (ARIMA, AutoARIMA)
-- Feature engineering & model evaluation
-- Model interpretation & business insights
+- **Programming:** Python, R, SQL, C#
+- **Analytics:** regression, classification, time-series forecasting, optimization, NLP
+- **Tools:** pandas, scikit-learn, Power BI, Tableau, Excel, Alteryx
 
-### Programming & Tools
-- Python • R • SQL • C#
-- Pandas • NumPy • Scikit-learn • Statsmodels
-- Power BI • Tableau • Excel • Alteryx
-- SQLite • Jupyter Notebook • GitHub
+## Connect
 
-### Business & Financial Analytics
-- Financial data analysis
-- KPI dashboards & reporting
-- Process optimization
-- Business intelligence & decision support
-- Risk & performance analysis
-
----
-
-## 📌 Featured Projects
-
-### 🩺 Diabetes Risk Prediction
-Machine learning project using CDC health indicators dataset to predict diabetes risk through classification models and feature engineering.
-
-**Tools:** Python, Scikit-learn, Pandas, SMOTE
-
----
-
-### 📈 NASDAQ Stock Price Forecasting
-Time-series forecasting project focused on predicting weekly NASDAQ stock prices using ARIMA and AutoARIMA models.
-
-**Tools:** Python, yFinance, Statsmodels, pmdarima
-
----
-
-### 🛒 Olist E-Commerce SQL Analytics
-Database design, SQL analytics, and ERD modeling project using the Olist e-commerce dataset.
-
-**Tools:** SQL, SQLite, Database Modeling, Excel
-
----
-
-## 🌐 Connect With Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/qtracie/
-- 📚 Medium: https://medium.com/@qtracie
-
----
-⭐ Always interested in analytics, AI, finance, and meaningful real-world projects.
+[LinkedIn](https://www.linkedin.com/in/qtracie/) · [Medium](https://medium.com/@qtracie)
